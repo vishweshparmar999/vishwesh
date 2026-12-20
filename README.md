@@ -26,10 +26,3 @@ Most of what I build lives in private repos, public repositories here are clean,
 | **Cloud & Infra** | Kubernetes (GKE), GCP, AWS, Azure, Docker, Linux |
 | **Observability** | Prometheus, Grafana, Splunk |
 | **CI/CD & Workflow** | GitHub Actions, Jenkins, JIRA, Confluence |
-
-## Background Snapshot
-- Previously led pre-sales/post-sales architecture, multi-node cloud deployments, and L2/L3 production support across Tier-1 APAC banks, payment processors, and fintech teams (including Digital Asset, HSBC engagements, Feedzai, SCMP, and Oracle Financial Services).
-- Experienced managing globally distributed engineering/support teams and running live technical discovery workshops, PoCs, and InfoSec/RFP reviews.
-
-## Availability
-- Open to senior roles in **SRE, DevSecOps, Production / Application Support, Solutions Engineering, and Technical Leadership** across Hong Kong, Singapore, and remote global teams.
